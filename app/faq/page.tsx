@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "../components/site/PageHero";
+import { createPageMetadata } from "../seo";
 
-export const metadata: Metadata = { title: "Dúvidas frequentes", description: "Respostas sobre catálogo, orçamento e atendimento EZComp." };
+export const metadata: Metadata = createPageMetadata({
+  title: "Dúvidas sobre Componentes e Orçamentos",
+  description: "Veja respostas sobre o catálogo EZComp, seleção de componentes elétricos, quantidades, atendimento e solicitação de orçamento pelo WhatsApp.",
+  path: "/faq",
+});
 
 const FAQS = [
   ["O site mostra preços?", "Não. O catálogo apresenta a linha de produtos e suas especificações principais. Os valores são informados em um orçamento personalizado."],

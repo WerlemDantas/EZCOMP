@@ -3,49 +3,56 @@ import { QuoteProvider } from "./components/sales/QuoteContext";
 import { FloatingWhatsApp } from "./components/site/FloatingWhatsApp";
 import { SiteFooter } from "./components/site/SiteFooter";
 import { SiteHeader } from "./components/site/SiteHeader";
-import { SITE_COMPANY, SITE_CONTACT } from "./site-config";
+import { DEFAULT_DESCRIPTION, SITE_NAME, SITE_URL } from "./seo";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_CONTACT.websiteHref),
-  applicationName: "EZComp Componentes",
+  metadataBase: new URL(SITE_URL),
+  applicationName: SITE_NAME,
   title: {
-    default: "EZComp | Componentes Industriais",
+    default: "EZComp | Componentes Elétricos e Industriais",
     template: "%s | EZComp",
   },
-  description:
-    "Componentes industriais para distribuição elétrica, conexão, comando e sinalização.",
+  description: DEFAULT_DESCRIPTION,
+  keywords: [
+    "componentes elétricos",
+    "componentes industriais",
+    "material elétrico",
+    "tomadas industriais",
+    "conectores multipolares",
+    "blocos de distribuição",
+    "prensa-cabos",
+    "botoeiras industriais",
+    "Carapicuíba",
+  ],
+  authors: [{ name: SITE_NAME, url: SITE_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  category: "Comércio de materiais elétricos",
+  formatDetection: { email: false, address: false, telephone: false },
   openGraph: {
     type: "website",
     locale: "pt_BR",
-    siteName: "EZComp Componentes",
+    siteName: SITE_NAME,
+    title: "EZComp | Componentes Elétricos e Industriais",
+    description: DEFAULT_DESCRIPTION,
+    url: "/",
   },
-};
-
-const organizationJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Store",
-  name: SITE_COMPANY.tradeName,
-  legalName: SITE_COMPANY.legalName,
-  taxID: SITE_COMPANY.taxId,
-  foundingDate: SITE_COMPANY.foundingDate,
-  description: SITE_COMPANY.primaryActivity,
-  url: SITE_CONTACT.websiteHref,
-  email: SITE_CONTACT.email,
-  telephone: "+55 11 5374-3034",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: SITE_CONTACT.addressLine,
-    addressLocality: "Carapicuíba",
-    addressRegion: "SP",
-    postalCode: SITE_CONTACT.postalCode,
-    addressCountry: "BR",
+  twitter: {
+    card: "summary_large_image",
+    title: "EZComp | Componentes Elétricos e Industriais",
+    description: DEFAULT_DESCRIPTION,
   },
-  contactPoint: {
-    "@type": "ContactPoint",
-    telephone: "+55 11 95374-3034",
-    contactType: "sales",
-    availableLanguage: "Portuguese",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 };
 
@@ -57,12 +64,6 @@ export default function RootLayout({
   return (
     <html lang="pt-BR">
       <body className="min-h-full flex flex-col">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(organizationJsonLd).replace(/</g, "\\u003c"),
-          }}
-        />
         <QuoteProvider>
           <SiteHeader />
           <div className="site-content">{children}</div>

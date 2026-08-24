@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { ProductsCatalog } from "../components/sales/ProductsCatalog";
 import { PageHero } from "../components/site/PageHero";
+import { createPageMetadata } from "../seo";
 
-export const metadata: Metadata = {
-  title: "Produtos",
-  description: "Catálogo de componentes industriais da EZComp para apresentação e solicitação de orçamento.",
-};
+export const metadata: Metadata = createPageMetadata({
+  title: "Catálogo de Componentes Elétricos e Industriais",
+  description: "Consulte blocos de distribuição, tomadas industriais, conectores, prensa-cabos, botoeiras e outros componentes elétricos da EZComp.",
+  path: "/produtos",
+});
 
 type ProductsPageProps = {
   searchParams: Promise<{

@@ -4,8 +4,13 @@ import { ListChecks, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { ContactForm } from "../components/site/ContactForm";
 import { PageHero } from "../components/site/PageHero";
 import { createWhatsAppUrl, SITE_CONTACT } from "../site-config";
+import { createPageMetadata } from "../seo";
 
-export const metadata: Metadata = { title: "Contato", description: "Fale com a equipe EZComp Componentes." };
+export const metadata: Metadata = createPageMetadata({
+  title: "Contato e Orçamento de Material Elétrico",
+  description: "Fale com a EZComp em Carapicuíba por WhatsApp, telefone ou e-mail para tirar dúvidas e solicitar orçamento de componentes elétricos.",
+  path: "/contato",
+});
 
 export default function ContactPage() {
   return (

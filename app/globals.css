@@ -300,6 +300,7 @@ button { cursor: pointer; }
 .quote-summary > small { grid-column: 1 / -1; margin-top: 4px; color: #8a95a4; font-size: .61rem; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
 .quote-form label, .contact-form label { display: flex; flex-direction: column; gap: 7px; color: #425166; font-size: .68rem; font-weight: 700; }
+.optional-field { color: var(--muted); font-size: .61rem; font-weight: 500; }
 .quote-form input, .contact-form input, .contact-form textarea { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #d3dae4; border-radius: 8px; outline: 0; background: #fff; font-size: .75rem; font-weight: 400; }
 .quote-form input:focus, .contact-form input:focus, .contact-form textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(36,104,210,.1); }
 .send-quote-button { width: 100%; min-height: 45px; display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 16px; color: #fff; border: 0; border-radius: 8px; background: var(--green); font-size: .76rem; font-weight: 800; }

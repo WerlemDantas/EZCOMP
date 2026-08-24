@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { QuotePanel } from "../components/sales/QuotePanel";
 import { PageHero } from "../components/site/PageHero";
+import { createPageMetadata } from "../seo";
 
-export const metadata: Metadata = {
-  title: "Minha lista",
+export const metadata: Metadata = createPageMetadata({
+  title: "Minha Lista de Orçamento",
   description: "Revise os produtos selecionados e prepare uma mensagem para a equipe EZComp.",
-};
+  path: "/orcamento",
+  noIndex: true,
+});
 
 export default function QuotePage() {
   return (

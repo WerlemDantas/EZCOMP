@@ -3,8 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { BadgeCheck, Boxes, ClipboardList, Headphones } from "lucide-react";
 import { PageHero } from "../components/site/PageHero";
+import { createPageMetadata } from "../seo";
 
-export const metadata: Metadata = { title: "Quem somos", description: "Conheça a EZComp Componentes e sua linha de componentes industriais." };
+export const metadata: Metadata = createPageMetadata({
+  title: "Sobre a EZComp Componentes Elétricos",
+  description: "Conheça a EZComp, loja de componentes elétricos e industriais em Carapicuíba com catálogo organizado e atendimento consultivo.",
+  path: "/quem-somos",
+});
 
 export default function AboutPage() {
   return (

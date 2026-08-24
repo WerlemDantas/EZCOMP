@@ -4,8 +4,13 @@ import { ClipboardList } from "lucide-react";
 import { CATEGORIES, CATEGORY_COPY } from "../components/sales/data";
 import { CategoryIcon } from "../components/sales/CategoryIcon";
 import { PageHero } from "../components/site/PageHero";
+import { createPageMetadata } from "../seo";
 
-export const metadata: Metadata = { title: "Soluções", description: "Linhas EZComp para distribuição, conexão, comando e sinalização industrial." };
+export const metadata: Metadata = createPageMetadata({
+  title: "Soluções em Componentes Elétricos Industriais",
+  description: "Soluções EZComp para distribuição elétrica, tomadas industriais, conexões multipolares, prensa-cabos, comando e sinalização.",
+  path: "/solucoes",
+});
 
 export default function SolutionsPage() {
   return (

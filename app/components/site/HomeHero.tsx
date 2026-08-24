@@ -11,7 +11,7 @@ export function HomeHero() {
         <div className="home-hero-content">
           <span className="eyebrow hero-eyebrow"><BadgeCheck size={17} /> Linha completa de componentes industriais</span>
           <h1 id="home-hero-title">Componentes industriais para projetos que <strong>não podem parar.</strong></h1>
-          <p>Distribuição elétrica, conexões, comando e sinalização em um catálogo técnico preparado para montar seu orçamento.</p>
+          <p>Blocos de distribuição, tomadas industriais, conectores, prensa-cabos, comando e sinalização em um catálogo técnico com atendimento em Carapicuíba e orçamento pelo WhatsApp.</p>
           <div className="hero-actions">
             <Link className="primary-cta" href="/produtos">Explorar produtos <ArrowRight size={18} /></Link>
             <Link className="secondary-cta" href="/orcamento">Montar orçamento <ClipboardList size={17} /></Link>
